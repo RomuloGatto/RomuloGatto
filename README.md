@@ -13,11 +13,12 @@ Ship practical systems. Automate the boring parts. Keep the stack understandable
 ## ./current-focus
 
 ```yaml
-source: github_public_activity
-generated_at: 2026-11-28T06:56:57.338Z
+source: groq_llm_wrapup + github_public_activity
+generated_at: 2026-11-29T06:23:11.509Z
 working_on:
-  - RomuloGatto/UptimeFlare contribution: ✔ Free and serverless uptime monitoring / status page on Cloudflare Wor…
-  - securo: Open-source personal finance manager. Self-hosted, privacy-first.
+  - securo: Python finance manager
+  - UptimeFlare: TS serverless uptime monitor
+  - Contributing to open-source projects
 
 operating_mode:
   - read live signals from recent repos, pushes and pull requests
