@@ -14,11 +14,11 @@ Ship practical systems. Automate the boring parts. Keep the stack understandable
 
 ```yaml
 source: groq_llm_wrapup + github_public_activity
-generated_at: 2026-12-01T15:01:04.739Z
+generated_at: 2026-12-02T20:44:43.850Z
 working_on:
-  - Building geo-aware uptime checks on Cloudflare Workers
-  - Expanding expense-tracking features in securo
-  - Optimizing TypeScript runtime for edge functions
+  - UptimeFlare: TS serverless uptime monitor on Cloudflare Workers.
+  - securo: Python privacy‑first personal finance manager.
+  - Open-source contributions: merged PRs, issue comments.
 
 operating_mode:
   - read live signals from recent repos, pushes and pull requests
