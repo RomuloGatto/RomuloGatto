@@ -14,11 +14,11 @@ Ship practical systems. Automate the boring parts. Keep the stack understandable
 
 ```yaml
 source: groq_llm_wrapup + github_public_activity
-generated_at: 2026-12-02T20:44:43.850Z
+generated_at: 2026-12-04T00:21:06.002Z
 working_on:
-  - UptimeFlare: TS serverless uptime monitor on Cloudflare Workers.
-  - securo: Python privacy‑first personal finance manager.
-  - Open-source contributions: merged PRs, issue comments.
+  - Python finance manager, privacy-first
+  - TS serverless uptime monitor on Cloudflare
+  - Contributing to open-source tooling
 
 operating_mode:
   - read live signals from recent repos, pushes and pull requests
