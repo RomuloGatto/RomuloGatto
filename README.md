@@ -13,12 +13,10 @@ Ship practical systems. Automate the boring parts. Keep the stack understandable
 ## ./current-focus
 
 ```yaml
-source: groq_llm_wrapup + github_public_activity
-generated_at: 2026-12-04T00:21:06.002Z
+source: github_public_activity
+generated_at: 2026-12-05T06:45:57.033Z
 working_on:
-  - Python finance manager, privacy-first
-  - TS serverless uptime monitor on Cloudflare
-  - Contributing to open-source tooling
+  - securo: Open-source personal finance manager. Self-hosted, privacy-first.
 
 operating_mode:
   - read live signals from recent repos, pushes and pull requests
@@ -31,7 +29,6 @@ operating_mode:
 
 | repo | latest signal | why it shows up | stack |
 | --- | --- | --- | --- |
-| [RomuloGatto/UptimeFlare](https://github.com/RomuloGatto/UptimeFlare) | merged PR in · 2026-11-04 | ✔ Free and serverless uptime monitoring / status page on Cloudflare Workers, with Geo-speci… | TypeScript |
 | [securo-finance/securo](https://github.com/securo-finance/securo) | merged PR in · 2026-11-19 | Open-source personal finance manager. Self-hosted, privacy-first. | Python · expense-tracker · finance-management |
 
 ## ./systems-i-like-building
