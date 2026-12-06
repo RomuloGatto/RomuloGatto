@@ -13,10 +13,12 @@ Ship practical systems. Automate the boring parts. Keep the stack understandable
 ## ./current-focus
 
 ```yaml
-source: github_public_activity
-generated_at: 2026-12-05T06:45:57.033Z
+source: groq_llm_wrapup + github_public_activity
+generated_at: 2026-12-06T06:33:41.866Z
 working_on:
-  - securo: Open-source personal finance manager. Self-hosted, privacy-first.
+  - Maintaining securo, a self‑hosted finance tracker
+  - Optimizing expense‑tracking algorithms
+  - Adding multi‑currency support
 
 operating_mode:
   - read live signals from recent repos, pushes and pull requests
