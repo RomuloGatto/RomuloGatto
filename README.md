@@ -14,11 +14,11 @@ Ship practical systems. Automate the boring parts. Keep the stack understandable
 
 ```yaml
 source: groq_llm_wrapup + github_public_activity
-generated_at: 2026-12-06T06:33:41.866Z
+generated_at: 2026-12-07T07:02:35.948Z
 working_on:
-  - Maintaining securo, a self‑hosted finance tracker
-  - Optimizing expense‑tracking algorithms
-  - Adding multi‑currency support
+  - Maintaining securo-finance/securo, 4784 stars
+  - Refining expense‑tracker, finance‑management
+  - Python dev, open‑source contributor
 
 operating_mode:
   - read live signals from recent repos, pushes and pull requests
