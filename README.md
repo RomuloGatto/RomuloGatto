@@ -14,7 +14,7 @@ Ship practical systems. Automate the boring parts. Keep the stack understandable
 
 ```yaml
 source: github_public_activity
-generated_at: 2026-12-09T10:23:34.247Z
+generated_at: 2026-12-10T13:42:29.654Z
 working_on:
   - securo: Open-source personal finance manager. Self-hosted, privacy-first.
 
