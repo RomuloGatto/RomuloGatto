@@ -62,9 +62,6 @@ https://linkedin.com/in/romulogatto
 
 $ open github
 https://github.com/RomuloGatto
-
-$ mail --compose
-mailto:romulo.gatto@gmail.com
 ```
 
 ## ./status
