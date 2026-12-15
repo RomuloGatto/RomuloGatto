@@ -14,7 +14,7 @@ Ship practical systems. Automate the boring parts. Keep the stack understandable
 
 ```yaml
 source: github_public_activity
-generated_at: 2026-12-14T13:07:44.705Z
+generated_at: 2026-12-15T18:56:54.573Z
 working_on:
   - romulogatto.github.io: Romulo Gatto website
   - securo: Open-source personal finance manager. Self-hosted, privacy-first.
