@@ -14,10 +14,9 @@ Ship practical systems. Automate the boring parts. Keep the stack understandable
 
 ```yaml
 source: github_public_activity
-generated_at: 2026-12-19T04:28:15.722Z
+generated_at: 2026-12-20T04:11:39.526Z
 working_on:
   - romulogatto.github.io: Romulo Gatto website
-  - securo: Open-source personal finance manager. Self-hosted, privacy-first.
 
 operating_mode:
   - read live signals from recent repos, pushes and pull requests
@@ -31,7 +30,6 @@ operating_mode:
 | repo | latest signal | why it shows up | stack |
 | --- | --- | --- | --- |
 | [RomuloGatto/romulogatto.github.io](https://github.com/RomuloGatto/romulogatto.github.io) | pushed to · 2026-12-13 | Romulo Gatto website | CSS |
-| [securo-finance/securo](https://github.com/securo-finance/securo) | merged PR in · 2026-11-19 | Open-source personal finance manager. Self-hosted, privacy-first. | Python · expense-tracker · finance-management |
 
 ## ./systems-i-like-building
 
