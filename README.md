@@ -13,12 +13,10 @@ Ship practical systems. Automate the boring parts. Keep the stack understandable
 ## ./current-focus
 
 ```yaml
-source: groq_llm_wrapup + github_public_activity
-generated_at: 2026-12-21T04:42:23.413Z
+source: github_public_activity
+generated_at: 2026-12-22T05:58:09.661Z
 working_on:
-  - CSS styling for portfolio site
-  - Responsive layout tweaks
-  - Deploying via GitHub Pages
+  - romulogatto.github.io: Romulo Gatto website
 
 operating_mode:
   - read live signals from recent repos, pushes and pull requests
