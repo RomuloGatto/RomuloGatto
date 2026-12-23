@@ -13,10 +13,12 @@ Ship practical systems. Automate the boring parts. Keep the stack understandable
 ## ./current-focus
 
 ```yaml
-source: github_public_activity
-generated_at: 2026-12-22T05:58:09.661Z
+source: groq_llm_wrapup + github_public_activity
+generated_at: 2026-12-23T05:19:49.275Z
 working_on:
-  - romulogatto.github.io: Romulo Gatto website
+  - Revamping romulogatto.github.io with modern CSS
+  - Building trotinho-mcp cursor plugin for MCP hosting
+  - Fine‑tuning site performance & accessibility
 
 operating_mode:
   - read live signals from recent repos, pushes and pull requests
@@ -30,6 +32,7 @@ operating_mode:
 | repo | latest signal | why it shows up | stack |
 | --- | --- | --- | --- |
 | [RomuloGatto/romulogatto.github.io](https://github.com/RomuloGatto/romulogatto.github.io) | pushed to · 2026-12-13 | Romulo Gatto website | CSS |
+| [RomuloGatto/trotinho-mcp](https://github.com/RomuloGatto/trotinho-mcp) | pushed to · 2026-12-22 | Public Cursor plugin and setup instructions for the hosted Trotinho MCP. | mixed |
 
 ## ./systems-i-like-building
 
