@@ -14,11 +14,11 @@ Ship practical systems. Automate the boring parts. Keep the stack understandable
 
 ```yaml
 source: groq_llm_wrapup + github_public_activity
-generated_at: 2026-12-23T05:19:49.275Z
+generated_at: 2026-12-24T05:25:29.467Z
 working_on:
-  - Revamping romulogatto.github.io with modern CSS
-  - Building trotinho-mcp cursor plugin for MCP hosting
-  - Fine‑tuning site performance & accessibility
+  - Updating romulogatto.github.io site
+  - Refining trotinho-mcp-cursor plugin
+  - Exploring skyfall local-first AI agent
 
 operating_mode:
   - read live signals from recent repos, pushes and pull requests
@@ -32,7 +32,8 @@ operating_mode:
 | repo | latest signal | why it shows up | stack |
 | --- | --- | --- | --- |
 | [RomuloGatto/romulogatto.github.io](https://github.com/RomuloGatto/romulogatto.github.io) | pushed to · 2026-12-13 | Romulo Gatto website | CSS |
-| [RomuloGatto/trotinho-mcp](https://github.com/RomuloGatto/trotinho-mcp) | pushed to · 2026-12-22 | Public Cursor plugin and setup instructions for the hosted Trotinho MCP. | mixed |
+| [RomuloGatto/trotinho-mcp-cursor](https://github.com/RomuloGatto/trotinho-mcp-cursor) | pushed to · 2026-12-22 | Public Cursor plugin and setup instructions for the hosted Trotinho MCP. | mixed |
+| [PycKamil/skyfall](https://github.com/PycKamil/skyfall) | starred · 2026-12-23 | A local-first macOS computer-use agent powered by Gemma and Apple Core AI. It understands y… | Swift |
 
 ## ./systems-i-like-building
 
