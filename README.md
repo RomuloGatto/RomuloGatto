@@ -13,12 +13,12 @@ Ship practical systems. Automate the boring parts. Keep the stack understandable
 ## ./current-focus
 
 ```yaml
-source: groq_llm_wrapup + github_public_activity
-generated_at: 2026-12-24T05:25:29.467Z
+source: github_public_activity
+generated_at: 2026-12-25T05:08:22.691Z
 working_on:
-  - Updating romulogatto.github.io site
-  - Refining trotinho-mcp-cursor plugin
-  - Exploring skyfall local-first AI agent
+  - romulogatto.github.io: Romulo Gatto website
+  - trotinho-mcp-cursor: Public Cursor plugin and setup instructions for the hosted Trotinho MCP.
+  - skyfall: A local-first macOS computer-use agent powered by Gemma and Apple Core AI.…
 
 operating_mode:
   - read live signals from recent repos, pushes and pull requests
