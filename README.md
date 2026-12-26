@@ -14,7 +14,7 @@ Ship practical systems. Automate the boring parts. Keep the stack understandable
 
 ```yaml
 source: github_public_activity
-generated_at: 2026-12-25T05:08:22.691Z
+generated_at: 2026-12-26T05:06:45.953Z
 working_on:
   - romulogatto.github.io: Romulo Gatto website
   - trotinho-mcp-cursor: Public Cursor plugin and setup instructions for the hosted Trotinho MCP.
@@ -31,7 +31,7 @@ operating_mode:
 
 | repo | latest signal | why it shows up | stack |
 | --- | --- | --- | --- |
-| [RomuloGatto/romulogatto.github.io](https://github.com/RomuloGatto/romulogatto.github.io) | pushed to · 2026-12-13 | Romulo Gatto website | CSS |
+| [RomuloGatto/romulogatto.github.io](https://github.com/RomuloGatto/romulogatto.github.io) | opened PR in · 2026-12-11 | Romulo Gatto website | CSS |
 | [RomuloGatto/trotinho-mcp-cursor](https://github.com/RomuloGatto/trotinho-mcp-cursor) | pushed to · 2026-12-22 | Public Cursor plugin and setup instructions for the hosted Trotinho MCP. | mixed |
 | [PycKamil/skyfall](https://github.com/PycKamil/skyfall) | starred · 2026-12-23 | A local-first macOS computer-use agent powered by Gemma and Apple Core AI. It understands y… | Swift |
 
