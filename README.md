@@ -13,13 +13,13 @@ Ship practical systems. Automate the boring parts. Keep the stack understandable
 ## ./current-focus
 
 ```yaml
-source: groq_llm_wrapup + github_public_activity
-generated_at: 2026-12-27T04:54:19.900Z
+source: github_public_activity
+generated_at: 2026-12-28T05:23:18.358Z
 working_on:
-  - rear: building bare-metal disaster recovery
-  - skyfall: local-first macOS AI agent
-  - trotinho-mcp-cursor: public cursor plugin
-  - romulogatto.github.io: website PRs
+  - romulogatto.github.io: Romulo Gatto website
+  - trotinho-mcp-cursor: Public Cursor plugin and setup instructions for the hosted Trotinho MCP.
+  - rear: Relax-and-Recover - Linux bare metal disaster recovery and system migration…
+  - skyfall: A local-first macOS computer-use agent powered by Gemma and Apple Core AI.…
 
 operating_mode:
   - read live signals from recent repos, pushes and pull requests
@@ -35,7 +35,7 @@ operating_mode:
 | [RomuloGatto/romulogatto.github.io](https://github.com/RomuloGatto/romulogatto.github.io) | opened PR in · 2026-12-11 | Romulo Gatto website | CSS |
 | [RomuloGatto/trotinho-mcp-cursor](https://github.com/RomuloGatto/trotinho-mcp-cursor) | pushed to · 2026-12-22 | Public Cursor plugin and setup instructions for the hosted Trotinho MCP. | mixed |
 | [rear/rear](https://github.com/rear/rear) | issuecomment · 2026-12-26 | Relax-and-Recover - Linux bare metal disaster recovery and system migration solution (cfr.… | Shell |
-| [PycKamil/skyfall](https://github.com/PycKamil/skyfall) | starred · 2026-12-23 | A local-first macOS computer-use agent powered by Gemma and Apple Core AI. It understands y… | Swift |
+| [PycKamil/skyfall](https://github.com/PycKamil/skyfall) | starred · 2026-12-23 | A local-first macOS computer-use agent powered by Gemma and Apple Core AI. It understands y… | Swift · ai · apple-silicon |
 
 ## ./systems-i-like-building
 
