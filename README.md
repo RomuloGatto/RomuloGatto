@@ -13,13 +13,13 @@ Ship practical systems. Automate the boring parts. Keep the stack understandable
 ## ./current-focus
 
 ```yaml
-source: groq_llm_wrapup + github_public_activity
-generated_at: 2026-12-29T06:26:27.791Z
+source: github_public_activity
+generated_at: 2026-12-30T05:32:48.108Z
 working_on:
-  - AI‑agent stack for SMBs (central)
-  - Cross‑OS input sync (beamer)
-  - Disaster‑recovery tooling (rear)
-  - Cursor plugin for MCP (trotinho‑mcp‑cursor)
+  - central: Sua empresa tocada por uma equipe de agentes de IA: redes sociais, vendas,…
+  - beamer: One keyboard and mouse for a Mac and a Windows PC over the local network, i…
+  - romulogatto.github.io: Romulo Gatto website
+  - rear: Relax-and-Recover - Linux bare metal disaster recovery and system migration…
 
 operating_mode:
   - read live signals from recent repos, pushes and pull requests
@@ -35,8 +35,8 @@ operating_mode:
 | [matheusmongarde/central](https://github.com/matheusmongarde/central) | opened issue in · 2026-12-29 | Sua empresa tocada por uma equipe de agentes de IA: redes sociais, vendas, estratégia e ope… | TypeScript · agentes-de-ia · ai-agents |
 | [kalkman-code/beamer](https://github.com/kalkman-code/beamer) | opened issue in · 2026-12-28 | One keyboard and mouse for a Mac and a Windows PC over the local network, in either directi… | Python · clipboard-sync · keyboard-sharing |
 | [RomuloGatto/romulogatto.github.io](https://github.com/RomuloGatto/romulogatto.github.io) | opened PR in · 2026-12-11 | Romulo Gatto website | CSS |
-| [RomuloGatto/trotinho-mcp-cursor](https://github.com/RomuloGatto/trotinho-mcp-cursor) | pushed to · 2026-12-22 | Public Cursor plugin and setup instructions for the hosted Trotinho MCP. | mixed |
 | [rear/rear](https://github.com/rear/rear) | issuecomment · 2026-12-26 | Relax-and-Recover - Linux bare metal disaster recovery and system migration solution (cfr.… | Shell |
+| [PycKamil/skyfall](https://github.com/PycKamil/skyfall) | starred · 2026-12-23 | A local-first macOS computer-use agent powered by Gemma and Apple Core AI. It understands y… | Swift · ai · apple-silicon |
 
 ## ./systems-i-like-building
 
