@@ -13,13 +13,12 @@ Ship practical systems. Automate the boring parts. Keep the stack understandable
 ## ./current-focus
 
 ```yaml
-source: github_public_activity
-generated_at: 2026-12-30T05:32:48.108Z
+source: groq_llm_wrapup + github_public_activity
+generated_at: 2026-12-31T05:35:11.239Z
 working_on:
-  - central: Sua empresa tocada por uma equipe de agentes de IA: redes sociais, vendas,…
-  - beamer: One keyboard and mouse for a Mac and a Windows PC over the local network, i…
-  - romulogatto.github.io: Romulo Gatto website
-  - rear: Relax-and-Recover - Linux bare metal disaster recovery and system migration…
+  - AI‑powered social media ops in TypeScript
+  - Keyboard/mouse sync across macOS & Windows in Python
+  - Local‑first macOS agent with Gemma in Swift
 
 operating_mode:
   - read live signals from recent repos, pushes and pull requests
