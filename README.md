@@ -14,11 +14,11 @@ Ship practical systems. Automate the boring parts. Keep the stack understandable
 
 ```yaml
 source: groq_llm_wrapup + github_public_activity
-generated_at: 2026-12-31T05:35:11.239Z
+generated_at: 2027-01-01T05:54:58.973Z
 working_on:
-  - AI‑powered social media ops in TypeScript
-  - Keyboard/mouse sync across macOS & Windows in Python
-  - Local‑first macOS agent with Gemma in Swift
+  - Skyfall: local‑first macOS agent with Gemma AI, no cloud
+  - Beamer: cross‑OS keyboard/mouse sharing over LAN
+  - Rear: bare‑metal disaster recovery & migration tool
 
 operating_mode:
   - read live signals from recent repos, pushes and pull requests
