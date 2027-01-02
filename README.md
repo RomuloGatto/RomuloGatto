@@ -13,12 +13,13 @@ Ship practical systems. Automate the boring parts. Keep the stack understandable
 ## ./current-focus
 
 ```yaml
-source: groq_llm_wrapup + github_public_activity
-generated_at: 2027-01-01T05:54:58.973Z
+source: github_public_activity
+generated_at: 2027-01-02T05:24:11.681Z
 working_on:
-  - Skyfall: local‑first macOS agent with Gemma AI, no cloud
-  - Beamer: cross‑OS keyboard/mouse sharing over LAN
-  - Rear: bare‑metal disaster recovery & migration tool
+  - central: Sua empresa tocada por uma equipe de agentes de IA: redes sociais, vendas,…
+  - beamer: One keyboard and mouse for a Mac and a Windows PC over the local network, i…
+  - romulogatto.github.io: Romulo Gatto website
+  - rear: Relax-and-Recover - Linux bare metal disaster recovery and system migration…
 
 operating_mode:
   - read live signals from recent repos, pushes and pull requests
